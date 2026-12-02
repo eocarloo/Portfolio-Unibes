@@ -1,0 +1,298 @@
+@font-face {
+    font-family: "HelpMe";
+    src: url(fontes/HelpMe.ttf);
+}
+
+* {
+    box-sizing: border-box;
+    /* Garante que padding e border não aumentem o tamanho dos elementos */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #FF0000;
+    background: linear-gradient(0deg, rgba(255, 0, 0, 1) 0%, rgba(135, 0, 0, 1) 18%, rgba(59, 0, 0, 1) 100%);
+    overflow-x: hidden;
+    /* Remove de forma definitiva a barra de rolagem horizontal */
+}
+
+#menu {
+    background-color: rgb(0 0 0);
+    margin: 0;
+    /* Zera qualquer margem */
+    top: 0;
+    /* Cola no topo absoluto da página */
+    left: 0;
+    /* Cola na esquerda absoluta */
+    width: 400px;
+    height: 100vh;
+    /* Ocupa exatamente 100% da altura da janela visível */
+    position: fixed;
+    /* Mantém o menu fixo na lateral ao rolar a página */
+    text-align: center;
+    box-shadow: 0px 0px 40px 5px rgb(0, 0, 0);
+    overflow-y: auto;
+    /* Se o menu for muito longo, cria uma barra de rolagem só nele */
+}
+
+.logo {
+    width: 200px;
+    margin-top: 20px;
+    border-radius: 50%;
+    border: 6px double;
+    border-color: rgb(255 0 0);
+    box-shadow: 0px 0px 40px 5px rgb(255 0 0);
+    padding: 0px;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}
+
+.logo:hover {
+    transform: scale(1.07) rotate(5deg);
+    box-shadow:
+        /* Mantém a sua borda interna intacta */
+        inset 0px 0px 0px 0px red,
+
+        /* CAMADAS DE BRILHO EXTERNO (Alteradas para máxima intensidade): */
+        0px 0px 8px 2px rgba(255, 0, 0, 1),
+        /* Luz central pura, 100% opaca e com 2px de expansão */
+        0px 0px 25px 5px rgba(255, 0, 0, 0.9),
+        /* Brilho médio encorpado e bem visível */
+        0px 0px 50px 10px rgba(255, 0, 0, 0.6);
+    /* Névoa gigante que se espalha pelo fundo */
+}
+
+
+h1 {
+    color: rgb(255 0 0);
+    font-family: Cooper Black;
+    font-size: 4rem;
+    text-shadow: 0px 0px 40px 5px rgba(255, 0, 0, 0.952);
+    margin: 20px;
+    transform: translateY(0px);
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+h1:hover,
+h2:hover {
+    transform: translateY(-8px);
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+    background-color: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    text-shadow: 0px 0px 4px rgba(255, 0, 0, 0.9),
+        0px 0px 12px rgba(255, 0, 0, 0.7),
+        0px 0px 25px rgba(255, 0, 0, 0.4);
+}
+
+#nome {
+    color: white;
+    font-family: Cooper Black;
+    font-size: 1.8rem;
+    text-shadow: 0px 0px 40px 5px rgba(255, 0, 0, 0.952);
+}
+
+h2 {
+    color: rgb(255, 255, 255);
+    font-family: "Cooper Black", serif;
+    font-size: 1.5rem;
+    text-shadow: 5px 2px 3px rgb(0, 0, 0);
+    transform: translateY(0px);
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.secret {
+    text-decoration: none;
+    font-family: "Coral Pixels", serif;
+    font-size: 30px;
+    text-shadow: 5px 2px 3px rgb(255, 0, 0);
+    color: white;
+}
+
+#curriculo {
+    text-decoration: none;
+    font-size: 20px;
+    font-family: Cooper Black;
+    text-shadow: 5px 2px 3px rgb(255, 0, 0);
+    color: rgb(255, 255, 255);
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    opacity: 1;
+    transform: translateY(0px);
+    transition: transform 0.2s ease-in, text-shadow 0.3s ease, background-color 0.3s;
+    margin: 18px 20px;
+    border-radius: 12px;
+}
+
+#portfolio {
+    text-decoration: none;
+    font-size: 20px;
+    font-family: Cooper Black;
+    text-shadow: 5px 2px 3px rgb(255, 0, 0);
+    color: rgb(255, 255, 255);
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    opacity: 1;
+    transform: translateY(0px);
+    transition: transform 0.2s ease-in-out, text-shadow 0.3s ease, background-color 0.3s;
+    margin: 18px 20px;
+    border-radius: 12px;
+}
+
+#contatos {
+    text-decoration: none;
+    font-size: 20px;
+    font-family: Cooper Black;
+    text-shadow: 5px 2px 3px rgb(255, 0, 0);
+    color: rgb(255, 255, 255);
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    opacity: 1;
+    transform: translateY(0px);
+    transition: transform 0.2s ease-in-out, text-shadow 0.3s ease, background-color 0.3s;
+    margin: 18px 20px;
+    border-radius: 12px;
+}
+
+#segredin {
+    text-decoration: none;
+    font-size: 20px;
+    font-family: Cooper Black;
+    text-shadow: 5px 2px 3px rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+    display: flex;
+    padding: 1.0rem;
+    flex-direction: column;
+    opacity: 1;
+    transition: background-color 0.4s ease-in-out;
+}
+
+
+#portfolio:hover,
+#contatos:hover,
+#curriculo:hover {
+    background-color: red;
+    color: rgb(255, 255, 255);
+    opacity: 1;
+    transform: translateY(-8px);
+    transition: transform 0.2s ease-in-out, text-shadow 0.3s ease;
+    box-shadow: 0 0 10px red, 0 0 25px rgb(175, 0, 0), 0 0 45px rgb(87, 1, 1)
+}
+
+
+#segredin:hover {
+    background-color: red;
+    color: rgb(0, 0, 0);
+    opacity: 1;
+}
+
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+header {
+    float: left;
+}
+
+
+.container-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-left: 27rem;
+    padding: 2rem;
+    text-align: center;
+    max-width: calc(100% - 29rem);
+    box-sizing: border-box;
+
+    /* MODIFIQUE ESTA LINHA ABAIXO: */
+    overflow: visible;
+    /* Permite que o brilho saia da caixa sem ser cortado */
+}
+
+/* Apenas cards de 2 a 7 no Flexbox */
+.card2,
+.card3,
+.card4,
+.card5,
+.card6,
+.card7 {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 1rem;
+    color: white;
+    flex: 1 1 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    box-shadow: inset 0px 0px 0px 4px rgb(158, 0, 0);
+    border: 5px solid rgb(253, 0, 0);
+    margin-top: 20px;
+}
+
+/* Card 1 e Card 8 com o mesmo estilo de posicionamento embaixo/topo */
+.card1,
+.card8 {
+    background-color: rgba(0, 0, 0, 0.5);
+    margin: 2rem 2rem 2rem 27rem;
+    padding: 20px;
+    border-radius: 1rem;
+    color: white;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    border: 5px solid rgb(253, 0, 0);
+    margin-bottom: 50px;
+}
+
+/* Efeito de hover atualizado para suavizar o brilho */
+.card1:hover,
+.card2:hover,
+.card3:hover,
+.card4:hover,
+.card5:hover,
+.card6:hover,
+.card7:hover,
+.card8:hover {
+    transform: translateY(-10px);
+    border-color: rgb(255, 60, 60);
+
+    box-shadow:
+        /* 1. Mantém a sua borda interna */
+        inset 0px 0px 0px 4px red,
+
+        /* 2. NOVA CAMADA: Brilho interno na borda externa para suavizar o limite do card */
+        inset 0px 0px 10px rgba(255, 0, 0, 0.8),
+
+        /* 3. CAMADAS DE BRILHO EXTERNO (Suavizadas aumentando o raio de desfoque): */
+        0px 0px 15px 3px rgba(255, 0, 0, 1),
+        /* Aumentado de 8px para 15px de desfoque */
+        0px 0px 35px 8px rgba(255, 0, 0, 0.85),
+        /* Aumentado de 25px para 35px de desfoque */
+        0px 0px 65px 15px rgba(255, 0, 0, 0.5);
+    /* Aumentado de 50px para 65px de desfoque */
+}
+
+.imgport {
+    display: flex;
+    justify-items: flex-end;
+}
+
+footer {
+    box-sizing: border-box;
+    width: auto;
+    /* Mudado de 100% para auto */
+    text-align: center;
+    padding: 20px 0;
+    color: #ffffff;
+    margin-left: 27rem;
+    /* Ajustado para alinhar perfeitamente com os seus cards */
+    clear: both;
+}
